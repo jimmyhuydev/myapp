@@ -1,0 +1,1 @@
+Testing myapp | bash | Dockerfile
